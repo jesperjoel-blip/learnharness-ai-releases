@@ -27,8 +27,9 @@ ab dann laufen alle weiteren Updates automatisch.
   („Weitere Informationen“ → „Trotzdem ausführen“).
 - Die Dateien in einem Release nicht umbenennen: Die App lädt exakt die in `latest.yml` genannten
   Namen (`LearnHarness-Setup-<version>.exe`, `latest.yml`, `.blockmap`).
-- Lerndaten liegen unter `%APPDATA%\LearnHarness` und werden von Updates und Deinstallation nicht
-  gelöscht.
+- Die App wird pro Benutzer nach `%LOCALAPPDATA%\Programs\LearnHarness` installiert.
+- Lerndaten liegen unter `%APPDATA%\learnharness-ai` (Update-Log: `updates.log` im selben Ordner) und
+  werden von Updates und Deinstallation nicht gelöscht.
 
 ## Warum ist dieses Repo öffentlich?
 
