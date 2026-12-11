@@ -4,13 +4,10 @@ Hier liegen **nur die fertigen Windows-Installer** und die Update-Datei (`latest
 LearnHarness-Desktop-App. Der Quellcode liegt im privaten Repo
 [`learnharness-ai`](https://github.com/jesperjoel-blip/learnharness-ai) und ist hier nicht enthalten.
 
-**Aktuelle Version: 1.1.0**
-
 ## Download
 
-[**LearnHarness-Setup-1.1.0.exe herunterladen**](https://github.com/jesperjoel-blip/learnharness-ai-releases/releases/latest/download/LearnHarness-Setup-1.1.0.exe)
-
-Oder über die [Release-Übersicht](https://github.com/jesperjoel-blip/learnharness-ai-releases/releases/latest).
+[**Neueste Version herunterladen**](https://github.com/jesperjoel-blip/learnharness-ai-releases/releases/latest)
+– dort liegt der Installer der aktuellen Version (`LearnHarness-Setup-<version>.exe`).
 
 ## Installation und Updates
 
